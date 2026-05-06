@@ -1,0 +1,2 @@
+t,llamacpp:prompt_tokens_total,llamacpp:tokens_predicted_total,llamacpp:requests_processing,llamacpp:requests_deferred,llamacpp:kv_cache_usage_ratio
+1778040000.0,511,480,0,0,0.00

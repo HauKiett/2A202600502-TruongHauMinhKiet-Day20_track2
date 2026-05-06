@@ -2,9 +2,9 @@
 ## llama.cpp throughout. No Docker. Cross-platform via 00-setup/*.
 
 VENV     := .venv
-PY       := $(VENV)/bin/python
-PIP      := $(VENV)/bin/pip
-LOCUST   := $(VENV)/bin/locust
+PY       := $(if $(wildcard $(VENV)/bin/python),$(VENV)/bin/python,python)
+PIP      := $(if $(wildcard $(VENV)/bin/pip),$(VENV)/bin/pip,pip)
+LOCUST   := $(if $(wildcard $(VENV)/bin/locust),$(VENV)/bin/locust,locust)
 
 # Detect OS for setup target. macOS, Linux, anything-else (Windows users use the .ps1 directly).
 OS := $(shell uname -s 2>/dev/null || echo Unknown)

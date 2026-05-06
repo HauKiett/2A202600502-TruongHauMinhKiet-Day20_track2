@@ -1,0 +1,42 @@
+{
+  "cpu": {
+    "arch": "AMD64",
+    "model": "Intel Core i5-13420H",
+    "cores_physical": 8,
+    "cores_logical": 12,
+    "avx2": true,
+    "avx512": false,
+    "neon": false,
+    "note": "detect-hardware.py ran, but Windows WMI/CIM was permission-limited in this shell, so CPU/RAM were corrected from the actual laptop spec."
+  },
+  "ram_gb": 24.0,
+  "gpu": {
+    "backends": {
+      "nvidia_cuda": true,
+      "amd_rocm": false,
+      "apple_metal": false,
+      "vulkan": false,
+      "cpu_only": false
+    },
+    "details": {
+      "nvidia": "NVIDIA GeForce RTX 2050, 4096 MiB",
+      "driver": "532.10",
+      "cuda_runtime_reported_by_nvidia_smi": "12.1"
+    }
+  },
+  "docker": {
+    "docker": false,
+    "compose": true
+  },
+  "recommendation": {
+    "recommended_paths": [
+      "01-llama-cpp-quickstart",
+      "02-llama-cpp-server",
+      "03-milestone-integration",
+      "BONUS-llama-cpp-optimization"
+    ],
+    "recommended_model": "Qwen2.5-1.5B-Instruct (Q4_K_M)",
+    "llama_cpp_backend": "CUDA target; CPU fallback used for measured baseline because llama-bench --list-devices returned no CUDA device",
+    "llama_cpp_cmake_flag": "-DGGML_CUDA=on"
+  }
+}

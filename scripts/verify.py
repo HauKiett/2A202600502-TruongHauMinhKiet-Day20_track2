@@ -14,6 +14,9 @@ import re
 import sys
 from pathlib import Path
 
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8")
+
 # Patterns that indicate the REFLECTION.md is still the template (placeholders left in).
 TEMPLATE_MARKERS = [
     r"<Họ Tên>",
